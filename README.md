@@ -4,7 +4,7 @@
 ### Hello World, I'm Thalles
 #### 💻 Fullstack Developer
 #### 🇧🇷 Born and raised in Brazil
-#### 📚 Graduated in systems analysis and development and post-graduated in software engineering
+#### 📚 Degree in systems analysis and development, postgraduate degree in software engineering and MBA in Web3
 
 <!-- Linguagens e Ferramentas -->
 
