@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
+  <title id="t">Thalles Lana</title>
+  <desc id="d">Engenheiro de Software Sênior, Full Stack e IA Aplicada. Triângulo vermelho da bandeira de Minas Gerais sobre fundo de pedra-sabão.</desc>
+
+  <!-- Paleta Minas: pedra-sabão, papel, tinta e o vermelho da bandeira de Minas -->
+  <rect x="3" y="3" width="1194" height="314" rx="14" fill="#DADBD4" stroke="#151614" stroke-width="6"/>
+
+  <!-- Triângulo com sombra dura -->
+  <g transform="rotate(-5 1000 190)">
+    <polygon points="1009,74 1101,234 917,234" fill="#151614"/>
+    <polygon points="1000,64 1092,224 908,224" fill="#D21F2F" stroke="#151614" stroke-width="8" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Adesivos de papel -->
+  <rect x="868" y="58" width="44" height="44" rx="4" fill="#F5F5F1" stroke="#151614" stroke-width="5" transform="rotate(-8 890 80)"/>
+  <rect x="1104" y="96" width="36" height="36" rx="4" fill="#F5F5F1" stroke="#151614" stroke-width="5" transform="rotate(6 1122 114)"/>
+  <rect x="1088" y="236" width="40" height="40" rx="4" fill="#F5F5F1" stroke="#151614" stroke-width="5" transform="rotate(-4 1108 256)"/>
+
+  <!-- Texto -->
+  <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#151614">
+    <text x="64" y="124" font-size="72" font-weight="800" letter-spacing="-2.5">Thalles Lana</text>
+    <text x="66" y="172" font-size="28" font-weight="500" fill="#4B4E48">Engenheiro de Software Sênior de Minas Gerais</text>
+  </g>
+
+  <!-- Tarja vermelha -->
+  <rect x="73" y="207" width="448" height="62" rx="6" fill="#151614"/>
+  <rect x="64" y="198" width="448" height="62" rx="6" fill="#D21F2F" stroke="#151614" stroke-width="5"/>
+  <text x="288" y="240" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.5" fill="#FFFFFF">Full Stack + IA Aplicada</text>
+</svg>

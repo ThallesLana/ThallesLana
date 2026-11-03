@@ -1,44 +1,46 @@
-<img align="right" src="https://user-images.githubusercontent.com/57325727/160325799-fde117e0-e47f-4158-a05c-4a6046c14681.svg" width="300"/>
+<p align="right">
+  <img src="https://img.shields.io/badge/English-D21F2F?style=flat-square" alt="English (current)" />
+  <a href="./README.pt-BR.md"><img src="https://img.shields.io/badge/Portugu%C3%AAs-151614?style=flat-square" alt="Ler em português" /></a>
+</p>
 
-<!-- Welcome -->
-### Hello World, I'm Thalles
-#### 💻 Fullstack Developer
-#### 🇧🇷 Born and raised in Brazil
-#### 📚 Degree in systems analysis and development, postgraduate degree in software engineering and MBA in Web3
+<p align="center">
+  <a href="https://thalles-lana.dev/?para=recrutar">
+    <img src="./banner.svg" alt="Thalles Lana, Senior Software Engineer from Minas Gerais, Brazil. Full Stack + Applied AI." width="100%" />
+  </a>
+</p>
 
-<!-- Linguagens e Ferramentas -->
+I build systems that scale and don't break at the wrong time. For the past 5+ years I've worked across the whole stack, from database modeling to the screen the user taps, and today I lead the technical side of projects at [B2ML Sistemas](https://www.linkedin.com/company/b2ml-sistemas/).
 
-### 👨‍💻 Languages and Tools:
-[![Angular Badge](https://img.shields.io/badge/Angular-6633cc?style=for-the-badge&logo=angular&logoColor=white)](https://angular.io/)
-[![Docker Badge](https://img.shields.io/badge/Docker-6633cc?style=for-the-badge&logo=docker&logoColor=white)](https://angular.io/)
-[![Figma Badge](https://img.shields.io/badge/Figma-6633cc?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/)
-[![JS Badge](https://img.shields.io/badge/JavaScript-6633cc?style=for-the-badge&logo=javascript&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
-[![Laravel Badge](https://img.shields.io/badge/Laravel-6633cc?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com/)
-[![MySQL Badge](https://img.shields.io/badge/MySQL-6633cc?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
-[![Mongo Badge](https://img.shields.io/badge/MongoDB-6633cc?style=for-the-badge&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
-[![NEST Badge](https://img.shields.io/badge/nestJS-6633cc?style=for-the-badge&logo=nestjs&logoColor=white)](https://nestjs.com/)
-[![Node Badge](https://img.shields.io/badge/nodeJS-6633cc?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/pt)
-[![PHP Badge](https://img.shields.io/badge/PHP-6633cc?style=for-the-badge&logo=php&logoColor=white)](https://php.net/)
-[![React Badge](https://img.shields.io/badge/React-6633cc?style=for-the-badge&logo=react&logoColor=white)](https://react.dev/)
-[![Strapi Badge](https://img.shields.io/badge/Strapi-6633cc?style=for-the-badge&logo=strapi&logoColor=white)](https://strapi.io/)
-[![TS Badge](https://img.shields.io/badge/TypeScript-6633cc?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+Lately I've been going deep on applied AI: integrating LLMs through the Claude API, building tools with the Model Context Protocol (MCP) and designing agent workflows.
 
-<!-- Contato -->
-### 🤝 Contact me:
-[![Gmail Badge](https://img.shields.io/badge/Gmail-6633cc?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thalles.lana1@gmail.com)
-[![Linkedin Badge](https://img.shields.io/badge/LinkedIn-6633cc?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thalles-lana/)
+### What I've shipped
 
-<!--
-**ThallesLana/ThallesLana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- Cut application response times by **up to 40%** and legacy system load times by **50%**
+- Spent 2 years on a **nationwide hospital system in Angola**, migrating legacy PHP to Laravel and structuring microservices
+- Automated internal processes that save my team **10+ hours a week**
+- Helped build **Educa Muriaé em Casa**, which kept remote learning running for **8,000+ public school students** during the pandemic
 
-Here are some ideas to get you started:
+### Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Back end:** TypeScript, Node.js / NestJS, Python / FastAPI, PHP / Laravel
+- **Front end:** React, Angular, Tailwind CSS
+- **Data:** PostgreSQL, MySQL, MongoDB
+- **Infra:** Docker, AWS (EC2, S3), NGINX
+- **AI:** Claude API, MCP, agents, Claude Code, Cursor
+
+### Projects
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [**Lanchin**](https://lanchin.com.br) | Food ordering and delivery system with real-time orders, in production | PHP, MySQL, JavaScript |
+| [**Todo Uai**](https://app-todo-uai.thalles-lana.dev/) | Task manager with an OAuth2 REST API, a React app and a landing page, built with a *jeitinho mineiro* | Node.js, MongoDB, React |
+| [**Economiza Aí**](https://github.com/ThallesLana/economiza-ai) | Personal finance REST API with auth, categories and reports (in progress) | NestJS, TypeORM, PostgreSQL |
+| [**thalles-lana.dev**](https://github.com/ThallesLana/landing-page) | My site: prerendered Preact, an audience switcher and an intro animation in pure SVG and CSS | Preact, TypeScript, Tailwind |
+
+### Get in touch
+
+- Site: [thalles-lana.dev](https://thalles-lana.dev/?para=recrutar)
+- LinkedIn: [in/thalles-lana](https://www.linkedin.com/in/thalles-lana/)
+- E-mail: contato@thalles-lana.dev
+
+Based in Muriaé, Minas Gerais, working remotely. Open to remote roles.
