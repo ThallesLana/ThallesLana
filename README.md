@@ -1,6 +1,6 @@
 <p align="right">
-  <img src="https://img.shields.io/badge/English-D21F2F?style=flat-square" alt="English (current)" />
-  <a href="./README.pt-BR.md"><img src="https://img.shields.io/badge/Portugu%C3%AAs-151614?style=flat-square" alt="Ler em português" /></a>
+  <img src="https://img.shields.io/badge/English-9E0B2B?style=flat-square" alt="English (current)" />
+  <a href="./README.pt-BR.md"><img src="https://img.shields.io/badge/Portugu%C3%AAs-121312?style=flat-square" alt="Ler em português" /></a>
 </p>
 
 <p align="center">
